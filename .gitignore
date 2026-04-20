@@ -1,0 +1,48 @@
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+## NuGet
+packages/
+*.nupkg
+**/[Pp]ackages/repositories.config
+
+## SQL Server
+*.mdf
+*.ldf
+*.ndf
+
+## Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+## NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+
+## Kiro IDE
+.kiro/
+
+## Misc
+*.tmp
+*.log
+*.bak
